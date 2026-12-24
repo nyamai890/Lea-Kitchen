@@ -29,3 +29,4 @@ This is an independent concept demonstration, not an official LEA Premium websit
 Recipe quantities and timings are home-cooking starting points; adjust to ingredient brands, equipment and personal preference.
 
 Food photography currently uses remote Unsplash image URLs and requires an internet connection.
+December 2026
